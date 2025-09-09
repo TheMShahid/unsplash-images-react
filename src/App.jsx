@@ -1,0 +1,15 @@
+import ThemeToggle from "./ThemeToggle";
+import SearchForm from "./SearchForm";
+import Gallery from "./Galler";
+
+const App = () => {
+  return (
+    <main>
+      <ThemeToggle />
+      <SearchForm />
+      <Gallery />
+    </main>
+  );
+};
+
+export default App;
